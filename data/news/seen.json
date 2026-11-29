@@ -96,6 +96,7 @@
 "https://divergencelabs.com/publications/ige-preprint.pdf",
 "https://doublepulsar.com/anthropic-hacked-to-deliver-remote-access-trojan-to-claude-developer-laptops-worldwide-1148a92baae2",
 "https://fig.blue/posts/duet-is-the-future/",
+"https://fleetlayer.ai/",
 "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
 "https://github.com/AbdullahAlhariri/penmentor",
 "https://github.com/FrigadeHQ/hob",
@@ -823,6 +824,8 @@
 "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
 "https://news.hada.io/topic?id=37973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
 "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+"https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
 "https://news.ycombinator.com/item?id=50059096",
 "https://news.ycombinator.com/item?id=50073471",
 "https://news.ycombinator.com/item?id=50085114",
@@ -840,6 +843,7 @@
 "https://pietromiotti.com/latest/maya-site/",
 "https://pipod.dev/",
 "https://rews.cc/a/anthropic-bans-cruelty-to-claude-still-won-t-say-what-it-pro-bd99f6",
+"https://session-vault.dev/",
 "https://simonwillison.net/2026/Nov/1/kyle-kingsbury/",
 "https://simonwillison.net/2026/Nov/10/llm-gemini/",
 "https://simonwillison.net/2026/Nov/10/muse-ember/",
@@ -869,6 +873,7 @@
 "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
 "https://simonwillison.net/2026/Nov/27/datasette-charts/",
 "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
 "https://simonwillison.net/2026/Nov/3/datasette-agent/",
 "https://simonwillison.net/2026/Nov/3/llm/",
 "https://simonwillison.net/2026/Nov/3/october-newsletter/",
@@ -932,6 +937,7 @@
 "https://tkgally.github.io/500-clocks/",
 "https://twitter.com/RealAstropulse/status/2126119408997466389",
 "https://twitter.com/claudeai/status/2119867114450268322",
+"https://twitter.com/jakozloski/status/2126281598517576049",
 "https://twitter.com/skirano/status/2125371115979641188",
 "https://uncracked.city",
 "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -1794,5 +1800,6 @@
 "https://www.youtube.com/watch?v=3TNpOD6bov8",
 "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
 "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
-"https://www.zohaib.cc/blog/smartest-claude-code-feature"
+"https://www.zohaib.cc/blog/smartest-claude-code-feature",
+"https://xinyadu.github.io/blog/claude-code-sabotage.html"
 ]
