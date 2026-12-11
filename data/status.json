@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10 19:50",
+  "generated_at": "2026-12-11 19:56",
   "timezone": "KST",
-  "today": "2026-12-10",
+  "today": "2026-12-11",
   "stale": false,
   "problems": [],
   "news": {
-    "files": 62,
-    "latest_date": "2026-12-10",
-    "items": 25,
+    "files": 63,
+    "latest_date": "2026-12-11",
+    "items": 13,
     "sources_ok": 10,
     "sources_total": 11,
     "recent_dates": [
+      "2026-12-11",
       "2026-12-10",
       "2026-12-09",
       "2026-12-08",
       "2026-12-07",
       "2026-12-06",
-      "2026-12-05",
-      "2026-12-04"
+      "2026-12-05"
     ],
     "days_old": 0
   },
