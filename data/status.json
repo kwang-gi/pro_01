@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 11:43",
+  "generated_at": "2026-12-22 12:31",
   "timezone": "KST",
   "today": "2026-12-22",
   "stale": false,
@@ -7,7 +7,7 @@
   "news": {
     "files": 73,
     "latest_date": "2026-12-22",
-    "items": 20,
+    "items": 23,
     "sources_ok": 10,
     "sources_total": 11,
     "recent_dates": [
